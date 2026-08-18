@@ -34,7 +34,6 @@ Currently exploring the intersection of:
 
 - 🎨 Product Design
 - 🧠 User Experience
-- 📊 Data Analytics
 - 🤖 AI-powered Products
 
 ---
