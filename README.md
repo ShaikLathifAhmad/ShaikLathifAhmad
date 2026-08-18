@@ -63,34 +63,6 @@ Currently exploring the intersection of:
 
 ---
 
-# Tech Stack
-
-## Design
-
-<p align="center">
-
-<a href="https://www.figma.com">
-
-</a>
-
-<img src="https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=adobexd&logoColor=FF61F6"/>
-
-</p>
-
----
-
-# Developer Dashboard
-
-<div align="center">
-
-| 🎨 **Product Design** | 🧠 **UX Research** | 🤖 **AI Products** |
-|:---------------------:|:------------------:|:---------------------:|:------------------:|
-| 0 → 1 Products | User Problems | AI-powered Experiences |
-
-</div>
-
----
-
 # Tech Overview
 
 | Category | Focus |
