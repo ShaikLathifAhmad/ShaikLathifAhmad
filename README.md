@@ -1,75 +1,82 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&customColorList=24,25,26,27,30&text=LATHIF%20AHMAD&fontColor=ffffff&fontSize=54&fontAlignY=38&desc=PRODUCT%20DESIGNER%20%E2%80%A2%20UX%20RESEARCHER%20%E2%80%A2%20FRONT-END%20DEVELOPER&descAlignY=60&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:0F172A,50:4F46E5,100:06B6D4&text=Lathif%20Ahmad&fontColor=ffffff&fontSize=60&desc=Product%20Designer%20%7C%20UX%20Researcher%20%7C%20Front-End%20Developer&descSize=18&descAlignY=72&animation=fadeIn" alt="Lathif Ahmad, Product Designer, UX Researcher and Front-End Developer"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&duration=3000&pause=900&color=6366F1&center=true&vCenter=true&width=650&lines=I+turn+ideas+into+intuitive+experiences;Research+first%2C+pixels+second;Building+0+%E2%86%92+1+products;Exploring+design+%2B+AI" alt="I turn ideas into intuitive experiences"/>
+
+<a href="https://www.linkedin.com/in/athif-ahmad-b2b4b3278"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.behance.net/hiro666yt"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"/></a>
 
 </div>
+
+## 👋 Hello there
+
+I'm a **product designer** who likes taking products from **0 → 1**: understanding the problem, shaping the experience and refining it until it feels obvious.
+
+```yaml
+name: Lathif Ahmad
+role: Product Designer & UX Researcher
+based_in: India
+exploring: [Product Design, User Experience, AI-powered Products]
+```
+
+## 🎯 What I do
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+<h3>🔍 Discover</h3>
+UX research<br>Problem framing<br>Data-driven decisions
+</td>
+<td width="33%" valign="top" align="center">
+<h3>✏️ Design</h3>
+Product design<br>Interaction design<br>SaaS experiences
+</td>
+<td width="33%" valign="top" align="center">
+<h3>🚀 Deliver</h3>
+0 → 1 development<br>Product strategy<br>Front-end basics
+</td>
+</tr>
+</table>
+
+## 🔁 How I work
+
+```mermaid
+flowchart LR
+    A[Research] --> B[Define] --> C[Design] --> D[Test] --> E[Ship]
+    D -.iterate.-> C
+```
+
+## 🧰 Toolkit
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&pause=1200&color=3B82F6&center=true&vCenter=true&width=750&lines=Product+Designer;UX+Researcher;Designing+Meaningful+Experiences;Building+Products+Users+Love"/>
+**Design**
 
-<br><br>
+<img src="https://skillicons.dev/icons?i=figma,xd" alt="Figma, Adobe XD"/>
 
-<a href="https://www.linkedin.com/in/athif-ahmad-b2b4b3278">
-<img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+**Build**
 
-&nbsp;
-
-<a href="https://www.behance.com/hiro666yt">
-<img src="https://img.shields.io/badge/Behance-111111?style=for-the-badge&logo=behance&logoColor=white"/>
-</a>
+<img src="https://skillicons.dev/icons?i=python,html,css,vscode,git,github" alt="Python, HTML, CSS, VS Code, Git, GitHub"/>
 
 </div>
 
----
+<!--
+## ✨ Featured work
+Remove these comment markers once you've filled in your projects.
 
-# About
-
-I'm a **Product Designer** passionate about transforming ideas into intuitive digital experiences.
-
-I enjoy working on **0 → 1 products**, solving user problems through research, interaction design, and data-driven decision-making.
-
-Currently exploring the intersection of:
-
-- 🎨 Product Design
-- 🧠 User Experience
-- 🤖 AI-powered Products
+| Project | What it solves | Link |
+|---|---|---|
+| Project name | One line on the problem and your role | [Case study](https://) |
+| Project name | One line on the problem and your role | [Case study](https://) |
+-->
 
 ---
 
-# Core Focus
+<div align="center">
 
-- Product Design
-- UX Research
-- 0 → 1 Product Development
-- SaaS Experiences
-- Interaction Design
-- AI-powered Products
+### 💬 Have an idea worth building? Let's talk.
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0F172A,50:4F46E5,100:06B6D4" alt=""/>
 
-
----
-
-# Tools
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=figma,vscode,git,github"/>
-
-<img src="https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=adobexd&logoColor=FF61F6"/>
-
-</p>
-
----
-
-# Tech Overview
-
-| Category | Focus |
-|-----------|-------|
-| **Design** | Product Design • UX Research • Interaction Design |
-| **Development** | Python • HTML • CSS • VS Code |
-| **Version Control** | Git • GitHub |
-| **Product** | 0 → 1 Products • SaaS Experiences • Product Strategy 
-
----
+</div>
